@@ -1,0 +1,90 @@
+@import "tailwindcss";
+
+@layer base {
+  html,
+  body,
+  #root {
+    width: 100%;
+    height: 100%;
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+    background-color: #0f172a;
+    color: #f8fafc;
+    font-family: 'Sarabun', system-ui, -apple-system, sans-serif;
+    line-height: 1.45;
+    -webkit-tap-highlight-color: transparent;
+    touch-action: none;
+    user-select: none;
+  }
+}
+
+.font-display {
+  font-family: 'Outfit', 'Sarabun', system-ui, sans-serif;
+}
+
+.font-mono-tabular {
+  font-family: 'JetBrains Mono', ui-monospace, monospace;
+  font-variant-numeric: tabular-nums;
+}
+
+.safe-top-bar {
+  padding-top: max(0.75rem, env(safe-area-inset-top));
+  padding-left: max(0.75rem, env(safe-area-inset-left));
+  padding-right: max(0.75rem, env(safe-area-inset-right));
+}
+
+.safe-bottom-bar {
+  padding-bottom: max(0.75rem, env(safe-area-inset-bottom));
+  padding-left: max(0.75rem, env(safe-area-inset-left));
+  padding-right: max(0.75rem, env(safe-area-inset-right));
+}
+
+.safe-title-pad {
+  padding-top: max(1.25rem, env(safe-area-inset-top));
+  padding-bottom: max(1.25rem, env(safe-area-inset-bottom));
+  padding-left: max(1.25rem, env(safe-area-inset-left));
+  padding-right: max(1.25rem, env(safe-area-inset-right));
+}
+
+@media (max-height: 500px) {
+  .safe-top-bar {
+    padding-top: max(0.375rem, env(safe-area-inset-top));
+  }
+  .safe-bottom-bar {
+    padding-bottom: max(0.375rem, env(safe-area-inset-bottom));
+  }
+  .safe-title-pad {
+    padding-top: max(0.75rem, env(safe-area-inset-top));
+    padding-bottom: max(0.75rem, env(safe-area-inset-bottom));
+  }
+}
+
+input[type="range"].metro-slider {
+  -webkit-appearance: none;
+  appearance: none;
+  background: rgba(148, 163, 184, 0.25);
+  height: 6px;
+  border-radius: 999px;
+  outline: none;
+}
+
+input[type="range"].metro-slider::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 18px;
+  height: 18px;
+  border-radius: 999px;
+  background: #f59e0b;
+  border: 2px solid #0f172a;
+  cursor: pointer;
+}
+
+input[type="range"].metro-slider::-moz-range-thumb {
+  width: 18px;
+  height: 18px;
+  border-radius: 999px;
+  background: #f59e0b;
+  border: 2px solid #0f172a;
+  cursor: pointer;
+}

@@ -1,0 +1,335 @@
+{
+  "start": {
+    "money": 50000,
+    "tax": 9,
+    "happiness": 0.6
+  },
+  "time": {
+    "tickSec": 2,
+    "monthSec": 60,
+    "evalCycleSec": 30,
+    "dayNightCycleSec": 240
+  },
+  "places": [
+    {
+      "id": "road",
+      "name": "ถนน",
+      "w": 1,
+      "h": 1,
+      "cost": 10,
+      "upkeep": 1
+    },
+    {
+      "id": "powerline",
+      "name": "เสาไฟ",
+      "w": 1,
+      "h": 1,
+      "cost": 5,
+      "upkeep": 0.2
+    },
+    {
+      "id": "zone",
+      "name": "ทาโซน",
+      "w": 1,
+      "h": 1,
+      "cost": 2,
+      "upkeep": 0
+    },
+    {
+      "id": "wind",
+      "name": "กังหันลม",
+      "shortLabel": "ลม 20MW",
+      "w": 1,
+      "h": 1,
+      "cost": 1500,
+      "upkeep": 60,
+      "powerMW": 20,
+      "height": 3.1,
+      "tintHex": 16317180,
+      "requiresRoad": false
+    },
+    {
+      "id": "coal",
+      "name": "โรงไฟฟ้าถ่านหิน",
+      "shortLabel": "ถ่านหิน 200MW",
+      "w": 3,
+      "h": 3,
+      "cost": 5000,
+      "upkeep": 400,
+      "powerMW": 200,
+      "pollution": 150,
+      "pollutionRadius": 12,
+      "height": 2.9,
+      "tintHex": 4674921,
+      "requiresRoad": false
+    },
+    {
+      "id": "pump",
+      "name": "สถานีสูบน้ำ",
+      "shortLabel": "ปั๊มน้ำ",
+      "w": 2,
+      "h": 2,
+      "cost": 800,
+      "upkeep": 50,
+      "waterCap": 500,
+      "roadDist": 40,
+      "height": 1.6,
+      "tintHex": 165063,
+      "requiresRoad": true
+    },
+    {
+      "id": "treat",
+      "name": "โรงบำบัด",
+      "shortLabel": "บำบัดน้ำ",
+      "w": 3,
+      "h": 3,
+      "cost": 2000,
+      "upkeep": 120,
+      "treatCap": 600,
+      "height": 1.35,
+      "tintHex": 889992,
+      "requiresRoad": true
+    },
+    {
+      "id": "fire",
+      "name": "ดับเพลิง",
+      "shortLabel": "ดับเพลิง",
+      "w": 2,
+      "h": 2,
+      "cost": 1200,
+      "upkeep": 100,
+      "radius": 15,
+      "strength": 255,
+      "serviceLayer": "fire",
+      "height": 1.5,
+      "tintHex": 14427686,
+      "requiresRoad": true
+    },
+    {
+      "id": "police",
+      "name": "ตำรวจ",
+      "shortLabel": "ตำรวจ",
+      "w": 2,
+      "h": 2,
+      "cost": 1200,
+      "upkeep": 100,
+      "radius": 15,
+      "strength": 150,
+      "serviceLayer": "police",
+      "height": 1.75,
+      "tintHex": 2450411,
+      "requiresRoad": true
+    },
+    {
+      "id": "hospital",
+      "name": "โรงพยาบาล",
+      "shortLabel": "โรงพยาบาล",
+      "w": 3,
+      "h": 3,
+      "cost": 3000,
+      "upkeep": 200,
+      "radius": 20,
+      "strength": 50,
+      "serviceLayer": "health",
+      "height": 2.6,
+      "tintHex": 14870768,
+      "requiresRoad": true
+    },
+    {
+      "id": "school",
+      "name": "โรงเรียน",
+      "shortLabel": "โรงเรียน",
+      "w": 3,
+      "h": 3,
+      "cost": 2000,
+      "upkeep": 150,
+      "radius": 12,
+      "strength": 50,
+      "serviceLayer": "education",
+      "height": 1.65,
+      "tintHex": 14251782,
+      "requiresRoad": true
+    },
+    {
+      "id": "park",
+      "name": "สวน",
+      "shortLabel": "สวน",
+      "w": 1,
+      "h": 1,
+      "cost": 100,
+      "upkeep": 3,
+      "radius": 5,
+      "strength": 40,
+      "height": 0.9,
+      "tintHex": 5213258,
+      "requiresRoad": false
+    }
+  ],
+  "buildings": [
+    {
+      "zone": "R",
+      "level": 1,
+      "residents": 5,
+      "power": 0.1,
+      "water": 1,
+      "value": 100
+    },
+    {
+      "zone": "R",
+      "level": 2,
+      "residents": 14,
+      "power": 0.25,
+      "water": 3,
+      "value": 280
+    },
+    {
+      "zone": "R",
+      "level": 3,
+      "residents": 30,
+      "power": 0.5,
+      "water": 6,
+      "value": 650
+    },
+    {
+      "zone": "C",
+      "level": 1,
+      "jobs": 4,
+      "customerCap": 4,
+      "goodsUsed": 6,
+      "power": 0.15,
+      "water": 1,
+      "value": 140
+    },
+    {
+      "zone": "C",
+      "level": 2,
+      "jobs": 10,
+      "customerCap": 11,
+      "goodsUsed": 15,
+      "power": 0.4,
+      "water": 3,
+      "value": 380
+    },
+    {
+      "zone": "C",
+      "level": 3,
+      "jobs": 24,
+      "customerCap": 28,
+      "goodsUsed": 36,
+      "power": 0.9,
+      "water": 6,
+      "value": 900
+    },
+    {
+      "zone": "I",
+      "level": 1,
+      "jobs": 8,
+      "goodsProduced": 10,
+      "power": 0.4,
+      "water": 2,
+      "value": 160,
+      "pollution": 60,
+      "pollutionRadius": 8
+    },
+    {
+      "zone": "I",
+      "level": 2,
+      "jobs": 18,
+      "goodsProduced": 25,
+      "power": 0.9,
+      "water": 5,
+      "value": 420,
+      "pollution": 80,
+      "pollutionRadius": 8
+    },
+    {
+      "zone": "I",
+      "level": 3,
+      "jobs": 36,
+      "goodsProduced": 55,
+      "power": 1.8,
+      "water": 10,
+      "value": 950,
+      "pollution": 100,
+      "pollutionRadius": 8
+    }
+  ],
+  "grid": {
+    "size": 128,
+    "chunkSize": 16,
+    "defaultRngSeed": 20260412,
+    "initialLandValue": 85
+  },
+  "loop": {
+    "fixedStepSec": 2.0,
+    "maxStepsPerFrame": 3,
+    "speeds": [0, 1, 3],
+    "trafficCooldownSec": 5,
+    "growthIntervalSec": 2.0,
+    "fireCheckIntervalSec": 60
+  },
+  "commands": {
+    "maxUndoHistory": 20,
+    "undoExpireSec": 10,
+    "bulldozeCost": 5
+  },
+  "buildingRules": {
+    "mergeMultiplier": 1.2,
+    "constructionDurationSec": 10,
+    "abandonGraceSec": 180,
+    "recoverGraceSec": 60,
+    "abandonDemandMinPop": 100,
+    "abandonDemandThreshold": -30,
+    "abandonPollutionR": 180,
+    "maxGrowthPerZonePerTick": 5,
+    "growthDemandDivisor": 20
+  },
+  "upgrades": {
+    "level2": {
+      "minLandValue": 90,
+      "maxPollution": 100,
+      "maxCrime": 120,
+      "maxTraffic": 200
+    },
+    "level3": {
+      "minLandValue": 160,
+      "maxPollution": 60,
+      "maxCrime": 80,
+      "maxTraffic": 160
+    },
+    "lotMerge": {
+      "size3x3MinLandValue": 180,
+      "size2x2MinLandValue": 120
+    }
+  },
+  "utilities": {
+    "sewageRatio": 0.8,
+    "sewageOverflowRadius": 6,
+    "defaultPlantPowerMW": 20,
+    "facilityPowerDemandMW": 0.5,
+    "facilityWaterDemand": 1
+  },
+  "economy": {
+    "minTaxRate": 0,
+    "maxTaxRate": 20,
+    "defaultServiceBudgetPct": 100,
+    "minServiceBudgetPct": 50,
+    "maxServiceBudgetPct": 120,
+    "workerRatio": 0.55,
+    "commercialDemandPopRatio": 0.3,
+    "goodsDemandPerPop": 0.1,
+    "demandLerpFactor": 0.2,
+    "happinessLerpFactor": 0.2,
+    "taxIncomeMultiplier": 1.0,
+    "emptyCityAttractionR": 10,
+    "loanAmount": 10000,
+    "loanMonths": 12,
+    "loanMonthlyPayment": 900,
+    "negativeFundsPenaltyMonths": 3,
+    "fireBaseRisk": {
+      "R": 0.25,
+      "C": 0.35,
+      "I": 0.55
+    }
+  }
+}

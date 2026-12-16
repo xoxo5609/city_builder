@@ -1,0 +1,6 @@
+{
+  "name": "MetroCore 3D",
+  "description": "3D mobile-ready city builder engine featuring unified texture atlases, 64-chunk instanced rendering, 3-tier LOD, zoom shadow hysteresis, and custom GLSL shaders.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

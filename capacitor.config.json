@@ -1,0 +1,11 @@
+{
+  "appId": "com.metrocore.citybuilder",
+  "appName": "MetroCore 3D",
+  "webDir": "dist",
+  "android": {
+    "backgroundColor": "#0f172a"
+  },
+  "server": {
+    "androidScheme": "https"
+  }
+}
